@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# 上传的临时文件
+uploads/
+*.tmp
+
+# 生成的报价 JSON
+*_rooms.json
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 截图（可选提交）
+screenshot.png
