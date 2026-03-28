@@ -22,5 +22,6 @@ uploads/
 .idea/
 *.swp
 
-# 截图（可选提交）
-screenshot.png
+# 截图和录屏
+*.png
+*.mov
